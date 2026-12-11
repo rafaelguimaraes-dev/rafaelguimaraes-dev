@@ -1,3 +1,5 @@
+![Banner de Rafael Guimarães](banner.jpg)
+
 ### Olá, eu sou o Rafael 👋
 
 Sou estudante de **Sistemas de Informação na UFVJM** e estagiário de desenvolvimento de software. Gosto de entender o problema antes de escrever código e de construir sistemas organizados e fáceis de manter.
